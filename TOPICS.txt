@@ -1,0 +1,15 @@
+elden-ring
+elden-ring-windows
+elden-ring-offline
+elden-ring-tool
+save-editor
+savegame
+fromsoftware
+elden-ring-save-editor
+elden-ring-config-editor
+elden-ring-profile-manager
+elden-ring-save-editor-windows
+elden-ring-rune-level-editing
+elden-ring-item-add-locally
+elden-ring-flag-editing
+elden-ring-checksum-fix
